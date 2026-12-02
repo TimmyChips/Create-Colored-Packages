@@ -8,12 +8,6 @@
   ],
   "mixins": [
     "accessors.PackagerBEAdvancementAccessorForge",
-    "compat.fluidlogistic.ClipboardPackagerUseBlockerMixin",
-    "compat.fluidlogistic.ClipboardPasteHandlerMixin",
-    "compat.fluidlogistic.ClipboardSetAddressPacketMixin",
-    "compat.fluidlogistic.HandPointerClearAddressPacketMixin",
-    "compat.fluidlogistic.HandPointerInteractionHandlerMixin",
-    "compat.fluidlogistic.HandPointerPackagerTogglePacketMixin",
     "compat.fluidlogistic.PackagerTargetHelperMixin",
     "compat.vibrantvaults.PackagerBEMixin",
     "logistics.ChainConveyerPackageMixinForge",
