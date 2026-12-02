@@ -14,12 +14,13 @@
     "compat.fluidlogistic.HandPointerClearAddressPacketMixin",
     "compat.fluidlogistic.HandPointerInteractionHandlerMixin",
     "compat.fluidlogistic.HandPointerPackagerTogglePacketMixin",
+    "compat.fluidlogistic.PackagerTargetHelperMixin",
+    "compat.vibrantvaults.PackagerBEMixin",
     "logistics.ChainConveyerPackageMixinForge",
     "logistics.FactoryGaugeBEMixinForge",
     "logistics.FrogportRendererMixinForge",
     "logistics.FrogportVisualMixinForge",
     "logistics.PackageEntityMixinForge",
-    "compat.vibrantvaults.PackagerBEMixin",
     "logistics.PackagerBlockMixinForge"
   ],
   "injectors": {

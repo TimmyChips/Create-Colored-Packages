@@ -24,12 +24,7 @@ public class ColoredPackagesMixinPlugin implements IMixinConfigPlugin {
 
     // All Create: FluidLogistic mixin classes to only load if that mod is loaded
     private static final List<String> LOGISTICS_MIXINS = List.of(
-            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.ClipboardPackagerUseBlockerMixin",
-            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.ClipboardPasteHandlerMixin",
-            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.ClipboardSetAddressPacketMixin",
-            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.HandPointerClearAddressPacketMixin",
-            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.HandPointerInteractionHandlerMixin",
-            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.HandPointerPackagerTogglePacketMixin"
+            "timmychips.colored_packages.neoforge.mixin.compat.fluidlogistic.PackagerTargetHelperMixin"
     );
 
     // Vibrant Vault mixins to apply if loaded

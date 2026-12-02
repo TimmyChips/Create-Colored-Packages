@@ -7,6 +7,7 @@ import net.neoforged.neoforge.registries.RegisterEvent;
 import timmychips.colored_packages.AllDyedArmInteractionPointTypes;
 import timmychips.colored_packages.ColoredPackages;
 import timmychips.colored_packages.compat.VibrantVaultsCompat;
+import timmychips.colored_packages.neoforge.compat.fluidlogistic.DyedPackagersPackagerAddress;
 
 @Mod(ColoredPackages.MOD_ID)
 public final class ColoredPackagesForge {
@@ -16,6 +17,7 @@ public final class ColoredPackagesForge {
         ColoredPackages.init();
         AllDyedBlockEntityTypesForge.register();
         AllPackageEntityTypesForge.register();
+        DyedPackagersPackagerAddress.register(); // Register DyedPackagers (and/or Vibrant Vaults) to FluidLogistics
         bus.addListener(AllPackageEntityTypesForge::registerEntityAttributes);
         bus.addListener(ModifyCreativeMenuForge::addTaggedPackagesForge);
         // Reload listener

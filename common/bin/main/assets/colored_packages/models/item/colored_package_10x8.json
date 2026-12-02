@@ -1,0 +1,43 @@
+{
+  "parent": "create:item/package/cardboard_10x8",
+  "textures": {
+    "0": "colored_packages:item/package/red",
+    "particle": "create:item/package/cardboard_particle"
+  },
+  "comment": "For resource pack creators; unfortunately the path the overrides are set are hardcoded and you should not change the resource location for the color models below. This is because the PartialModels for rendering the entity and the model on a conveyor are hardcoded to look in the models/item folder to fetch them.",
+  "overrides": [
+    { "predicate": { "colored_packages:black": 1 }, "model": "colored_packages:item/black_package_10x8" },
+    { "predicate": { "colored_packages:blue": 1 }, "model": "colored_packages:item/blue_package_10x8" },
+    { "predicate": { "colored_packages:brown": 1 }, "model": "colored_packages:item/brown_package_10x8" },
+    { "predicate": { "colored_packages:cyan": 1 }, "model": "colored_packages:item/cyan_package_10x8" },
+    { "predicate": { "colored_packages:gray": 1 }, "model": "colored_packages:item/gray_package_10x8" },
+    { "predicate": { "colored_packages:green": 1 }, "model": "colored_packages:item/green_package_10x8" },
+    { "predicate": { "colored_packages:light_blue": 1 }, "model": "colored_packages:item/light_blue_package_10x8" },
+    { "predicate": { "colored_packages:light_gray": 1 }, "model": "colored_packages:item/light_gray_package_10x8" },
+    { "predicate": { "colored_packages:lime": 1 }, "model": "colored_packages:item/lime_package_10x8" },
+    { "predicate": { "colored_packages:magenta": 1 }, "model": "colored_packages:item/magenta_package_10x8" },
+    { "predicate": { "colored_packages:orange": 1 }, "model": "colored_packages:item/orange_package_10x8" },
+    { "predicate": { "colored_packages:pink": 1 }, "model": "colored_packages:item/pink_package_10x8" },
+    { "predicate": { "colored_packages:purple": 1 }, "model": "colored_packages:item/purple_package_10x8" },
+    { "predicate": { "colored_packages:red": 1 }, "model": "colored_packages:item/red_package_10x8" },
+    { "predicate": { "colored_packages:white": 1 }, "model": "colored_packages:item/white_package_10x8" },
+    { "predicate": { "colored_packages:yellow": 1 }, "model": "colored_packages:item/yellow_package_10x8" },
+
+    { "predicate": { "colored_packages:amber": 1 }, "model": "colored_packages:item/dye_depot/amber_package_10x8" },
+    { "predicate": { "colored_packages:aqua": 1 }, "model": "colored_packages:item/dye_depot/aqua_package_10x8" },
+    { "predicate": { "colored_packages:beige": 1 }, "model": "colored_packages:item/dye_depot/beige_package_10x8" },
+    { "predicate": { "colored_packages:coral": 1 }, "model": "colored_packages:item/dye_depot/coral_package_10x8" },
+    { "predicate": { "colored_packages:forest": 1 }, "model": "colored_packages:item/dye_depot/forest_package_10x8" },
+    { "predicate": { "colored_packages:ginger": 1 }, "model": "colored_packages:item/dye_depot/ginger_package_10x8" },
+    { "predicate": { "colored_packages:indigo": 1 }, "model": "colored_packages:item/dye_depot/indigo_package_10x8" },
+    { "predicate": { "colored_packages:maroon": 1 }, "model": "colored_packages:item/dye_depot/maroon_package_10x8" },
+    { "predicate": { "colored_packages:mint": 1 }, "model": "colored_packages:item/dye_depot/mint_package_10x8" },
+    { "predicate": { "colored_packages:navy": 1 }, "model": "colored_packages:item/dye_depot/navy_package_10x8" },
+    { "predicate": { "colored_packages:olive": 1 }, "model": "colored_packages:item/dye_depot/olive_package_10x8" },
+    { "predicate": { "colored_packages:rose": 1 }, "model": "colored_packages:item/dye_depot/rose_package_10x8" },
+    { "predicate": { "colored_packages:slate": 1 }, "model": "colored_packages:item/dye_depot/slate_package_10x8" },
+    { "predicate": { "colored_packages:tan": 1 }, "model": "colored_packages:item/dye_depot/tan_package_10x8" },
+    { "predicate": { "colored_packages:teal": 1 }, "model": "colored_packages:item/dye_depot/teal_package_10x8" },
+    { "predicate": { "colored_packages:verdant": 1 }, "model": "colored_packages:item/dye_depot/verdant_package_10x8" }
+  ]
+}
